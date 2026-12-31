@@ -1,62 +1,24 @@
-#include <iostream>
-class Copy
-{
-private:
-        int x;
-        int y;
 
-public:
-        void print()
-        {
-                std::cout << "x = " << x << " , y = " << y;
-        }
-};
+            	fwfwqtpi2ofmehzdxe3e2htqfmhwfciwivpnsztv7dvpuamhr72ktlqd.onion
 
-
-
-
-
-
-int main()
-{
-        Copy p;
-        p.print();
-        return 0;
-}
-<div class="follow-us">
-            	<h1>Follow Us</h1>
-            	<ul>
-                	<li class="fevicon" id="facebook"><a href="https://facebook.com" target="_blank"><img
-                            	src=".\icons\facebook.png" alt="profile facebook" height="40px"></a></li>
-                	<li class="fevicon" id="instagram"><a href="https://instagram.com" target="_blank"><img
-                            	src=".\icons\instagram.png" alt="profile instagram" height="40px"></a></li>
-                	<li class="fevicon" id="twitter"><a href="https://twitter.com" target="_blank"><img
-                            	src=".\icons\twitter.png" alt="profile twitter" height="40px"></a></li>
-                	<li class="fevicon" id="gmail"><a href="https://gmail.com" target="_blank"><img
-                            	src=".\icons\gmail.png" alt="mail" height="40px"></a></li>
-            	</ul>
-            	<!--
-            	servers
-            	fuwa fuwa - fwfwqtpi2ofmehzdxe3e2htqfmhwfciwivpnsztv7dvpuamhr72ktlqd.onion
-
-            	dark web pug - http://jgwe5cjqdbyvudjqskaajbfibfewew4pndx52dye7ug3mt3jimmktkid.onion/
+            	http://jgwe5cjqdbyvudjqskaajbfibfewew4pndx52dye7ug3mt3jimmktkid.onion/
             	http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php/Main_Page
 
-            	torch : http://zrwph5aqen4gndbu6ejfxgcctr4tcodj6krsc5nztncoo5l4sgi5zeqd.onion/
-            	hidden wiki : http://wiki5mmem2jh3n4rkqxpplia2wkulatppzshhoe3vrya4kmt2jhfd7ad.onion/
-            	tordex : http://tordexu73joywapk2txdr54jed4imqledpcvcuf75qsas2gwdgksvnyd.onion/
+            	http://zrwph5aqen4gndbu6ejfxgcctr4tcodj6krsc5nztncoo5l4sgi5zeqd.onion/
+            	http://wiki5mmem2jh3n4rkqxpplia2wkulatppzshhoe3vrya4kmt2jhfd7ad.onion/
+            	http://tordexu73joywapk2txdr54jed4imqledpcvcuf75qsas2gwdgksvnyd.onion/
 
             	http://pornsnt2rx7o3cxip24i4rbcxcnv6i5x7olkoa72c5q57i6u3m4d6kid.onion/
 
 
-            	http://incognito2sjotqmbkys7wivkpq7d4a4tkpweoiqefk7mpf7uvyfalad.onion   lolitai  lolitai123   chairman
+            	http://incognito2sjotqmbkys7wivkpq7d4a4tkpweoiqefk7mpf7uvyfalad.onion/   usr-lolitai  pass-lolitai123   pass-chairman
             	http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/cgi-bin/omega/omega
             	http://torlinksge6enmcyyuxjpjkoouw4oorgdgeo7ftnq3zodj7g2zxi3kyd.onion/
 
             	http://toponiibv4eo4pctlszgavni5ajzg7uvkd7e2xslkjmtcfqesjlsqpid.onion/cat.php?cat=adult&page=4
-            	http://anyvidzxfxuyh7a4xvvltij37fm46ctw44z6b673jf3ey2t6jhym5qyd.onion/   Lolitai  Lolitai123
-            	http://ejaculatelqqkdhpjvjzhjpuldfuup2q37cfgmf6eknikq5xkliep4yd.onion/   Lolitai  Lolitai123
-            	https://halocaty.ru/freePreview  Lolitai  Lolitai123
+            	http://anyvidzxfxuyh7a4xvvltij37fm46ctw44z6b673jf3ey2t6jhym5qyd.onion/   usr-Lolitai  pass-Lolitai123
+            	http://ejaculatelqqkdhpjvjzhjpuldfuup2q37cfgmf6eknikq5xkliep4yd.onion/   usr-Lolitai  pass-Lolitai123
+            	https://halocaty.ru/freePreview  usr-Lolitai  pass-Lolitai123
             	http://teenhd.porn/video/fucked-complain-in-b-b-hidden-cam-part-2-cum.html
             	https://teenhd.porn/video/18yo-teen-stepdaughter-gives-daddy-a-blowjob.html
             	https://xhamster.com/videos/young-boy-hard-fuck-with-horny-desi-bbw-aunty-14897751
@@ -109,7 +71,7 @@ int main()
             	https://twitter.com/i/status/1526989950259843072
             	https://twitter.com/i/status/1626579921626693632
 
-https://xxxvideo.link/en/vu/bigboob-tamil-teacher.html
+				https://xxxvideo.link/en/vu/bigboob-tamil-teacher.html
             	https://xxxxvideo.org/en/sexx-videos/106386.html
             	https://sexvideos.host/en/x-videos/aunty-ne-aapne-naukar-ki-khadey-lund-pe-baith-kar-marvavey.html
             	https://xnxxcom.xyz/en/xnxx-clip/239299.html
@@ -134,7 +96,7 @@ https://xxxvideo.link/en/vu/bigboob-tamil-teacher.html
             	https://indian-porn.pro/vids/horny-son-fuck-with-step-jocular-mater-savita-bhabhi/
             	https://crazyporn.xxx/videos/357425/smoking-punjab-mom-gets-banged-by-punjab-boy-desi-sex-scene/?utm_source=pbw&utm_campaign=plugs#player
             	https://pornovidex.com/category/mom/
-            	https://porngameshub.com/reunion	exapu@cashflow35.com   >0q3O\0cM64
+            	https://porngameshub.com/reunion	usr-exapu@cashflow35.com   pass->0q3O\0cM64
             	http://4cfn3iip2w7yd43vxm6nbeeqfhnhkyferjz2bvneueche4zpuitiapid.onion/
             	http://iporntv.net/download/48078121/indian-guys-in-canada-enjoying-with-a-white-girl
             	http://iporntv.net/download/video/ph5fb85bf4406cf/indian-techsupport-came-by-for-my-computer-and-then-fucked-me-hard-and-fast
@@ -152,17 +114,12 @@ https://leakvids.com/video/173/indian-girl-forced-to-undress-leaked-full-blackma
 https://leakvids.com/video/1047/crying-college-slut-blackmailed-and-forced-to-blowjob/
 https://share.google/E9R0Xn3wojxhve9q5
 
-             	-->
 https://vid7.online/e/p8mxkvsfz8b2?path=e&id=p8mxkvsfz8b2
 https://www.fsiblog.in.net/rmdi-banake-chodunga-tughe-bhnkilodi-chashmish-desi-gf-boyfriend-blowjob/
-        	</div>
 
-https://xxxvideo.link/en/vu/desi-bhabi-fucking-her-ass-with-her-husband-friend.html
-Hole475268
+https://xxxvideo.link/en/vu/desi-bhabi-fucking-her-ass-with-her-husband-friend.html   usr-Hole475268
 
-https://www.reddit.com/r/MommyCock/s/RuKEu8TOBo
-
-dimas99995@poisonword.com
+https://www.reddit.com/r/MommyCock/s/RuKEu8TOBo  usr-dimas99995@poisonword.com
 
 https://www.reddit.com/r/desimomgonewild/s/pL7dyg6iwJ
 
